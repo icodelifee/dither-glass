@@ -1,0 +1,45 @@
+{
+  "manifestVersion": 2,
+  "id": "dither-glass",
+  "name": "Dither Glass",
+  "version": "0.4.0",
+  "description": "MonoCode-inspired glass themes: five neon palettes over dithered, top-to-bottom fading scenery wallpapers.",
+  "author": {
+    "name": "Mithun S. Menon",
+    "url": "https://github.com/mithunsmenon_TAI"
+  },
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.254"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "dither-glass-dark",
+        "title": "Dither Glass — Violet",
+        "path": "themes/dark.json"
+      },
+      {
+        "id": "dither-glass-cyan",
+        "title": "Dither Glass — Cyan",
+        "path": "themes/cyan.json"
+      },
+      {
+        "id": "dither-glass-pink",
+        "title": "Dither Glass — Pink",
+        "path": "themes/pink.json"
+      },
+      {
+        "id": "dither-glass-amber",
+        "title": "Dither Glass — Amber",
+        "path": "themes/amber.json"
+      },
+      {
+        "id": "dither-glass-ice",
+        "title": "Dither Glass — Ice",
+        "path": "themes/ice.json"
+      }
+    ]
+  }
+}

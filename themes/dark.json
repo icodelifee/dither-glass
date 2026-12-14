@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#0a0b12",
+    "--foreground": "#f1eefb",
+    "--editor-surface": "#0b0c15",
+    "--card": "#10111c",
+    "--card-foreground": "#f1eefb",
+    "--popover": "#13141f",
+    "--popover-foreground": "#f1eefb",
+    "--primary": "#9d7bff",
+    "--primary-foreground": "#0a0714",
+    "--secondary": "#1a1b2b",
+    "--secondary-foreground": "#f1eefb",
+    "--muted": "#161725",
+    "--muted-foreground": "#b3aed2",
+    "--accent": "#232438",
+    "--accent-foreground": "#f5f2ff",
+    "--border": "#2a2b3d",
+    "--floating-border": "#3a3b57",
+    "--menu-separator": "#24253a",
+    "--input": "#303148",
+    "--ring": "#c4b5fd",
+    "--chart-1": "#9d7bff",
+    "--chart-2": "#22d3ee",
+    "--chart-3": "#ff4fd8",
+    "--chart-4": "#f472b6",
+    "--chart-5": "#facc15",
+    "--sidebar": "#0c0d17",
+    "--sidebar-foreground": "#eae7f8",
+    "--sidebar-primary": "#9d7bff",
+    "--sidebar-primary-foreground": "#0a0714",
+    "--sidebar-accent": "#1f2033",
+    "--sidebar-accent-foreground": "#f5f2ff",
+    "--sidebar-border": "#22233a",
+    "--sidebar-ring": "#c4b5fd",
+    "--worktree-sidebar": "#0c0d17",
+    "--worktree-sidebar-foreground": "#eae7f8",
+    "--worktree-sidebar-accent": "#1f2033",
+    "--worktree-sidebar-accent-foreground": "#f5f2ff",
+    "--worktree-sidebar-border": "#22233a",
+    "--worktree-sidebar-section-divider": "#26273d",
+    "--worktree-sidebar-ring": "#c4b5fd",
+    "--worktree-sidebar-active": "rgba(157, 123, 255, 0.16)",
+    "--worktree-sidebar-active-border": "#4c3d7a",
+    "--host-badge": "#2a2140",
+    "--host-badge-foreground": "#c9b8ff",
+    "--tab-bar": "#0d0e18",
+    "--tab-active": "#1d1e30",
+    "--tab-active-foreground": "#f5f2ff",
+    "--tab-inactive-foreground": "#a29dbe",
+    "--split-divider": "#232438",
+    "--split-divider-hover": "#3a3b57",
+    "--chat-user-message": "rgba(157, 123, 255, 0.16)",
+    "--chat-bold-foreground": "#ffffff",
+    "--chat-muted-foreground": "#b0aac8",
+    "--chat-inline-code": "rgba(125, 211, 252, 0.12)",
+    "--chat-inline-code-foreground": "#e9e4ff",
+    "--chat-inline-code-border": "rgba(196, 181, 253, 0.28)",
+    "--chat-code-block": "rgba(4, 5, 12, 0.72)",
+    "--chat-selection": "rgba(157, 123, 255, 0.35)",
+    "--chat-selection-foreground": "#ffffff",
+    "--text-link": "#7dd3fc",
+    "--theme-accent-foreground": "#0a0714",
+    "--editor-selection": "rgba(139, 92, 246, 0.35)",
+    "--diff-added": "#4ade80",
+    "--diff-removed": "#fb7185",
+    "--git-decoration-added": "#4ade80",
+    "--git-decoration-modified": "#fbbf24",
+    "--git-decoration-deleted": "#fb7185",
+    "--git-decoration-renamed": "#22d3ee",
+    "--git-decoration-untracked": "#a78bfa",
+    "--git-decoration-copied": "#5eead4",
+    "--git-decoration-ignored": "#7c7a90"
+  },
+  "tokenColors": [
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#8b86a8",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": ["keyword", "storage"],
+      "settings": {
+        "foreground": "#ff7ad9"
+      }
+    },
+    {
+      "scope": "string",
+      "settings": {
+        "foreground": "#7ee7c7"
+      }
+    },
+    {
+      "scope": ["constant.numeric", "constant.language"],
+      "settings": {
+        "foreground": "#ffb86c"
+      }
+    },
+    {
+      "scope": ["entity.name.function", "support.function"],
+      "settings": {
+        "foreground": "#82d8ff"
+      }
+    },
+    {
+      "scope": ["entity.name.type", "entity.name.class", "support.type"],
+      "settings": {
+        "foreground": "#c4b5fd"
+      }
+    },
+    {
+      "scope": "variable",
+      "settings": {
+        "foreground": "#e6e1f5"
+      }
+    },
+    {
+      "scope": "markup.heading",
+      "settings": {
+        "foreground": "#ff7ad9",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": "markup.underline.link",
+      "settings": {
+        "foreground": "#7dd3fc"
+      }
+    }
+  ],
+  "background": {
+    "path": "images/violet.webp",
+    "opacity": 1.0,
+    "size": "cover",
+    "position": "center"
+  }
+}
