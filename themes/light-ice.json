@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "base": "light",
+  "tokens": {
+    "--background": "#f6f8fb",
+    "--foreground": "#121822",
+    "--editor-surface": "#fbfcfd",
+    "--card": "#fdfefe",
+    "--card-foreground": "#121822",
+    "--popover": "#fefeff",
+    "--popover-foreground": "#121822",
+    "--primary": "#475569",
+    "--primary-foreground": "#ffffff",
+    "--secondary": "#e8ebef",
+    "--secondary-foreground": "#121822",
+    "--muted": "#eceff3",
+    "--muted-foreground": "#48566a",
+    "--accent": "#dee1e7",
+    "--accent-foreground": "#121822",
+    "--border": "#d2d4d8",
+    "--floating-border": "#b2b5ba",
+    "--menu-separator": "#dbdde1",
+    "--input": "#bfc2c7",
+    "--ring": "#5d697b",
+    "--chart-1": "#475569",
+    "--chart-2": "#0891b2",
+    "--chart-3": "#7c3aed",
+    "--chart-4": "#b45309",
+    "--chart-5": "#15803d",
+    "--sidebar": "#eef0f3",
+    "--sidebar-foreground": "#121822",
+    "--sidebar-primary": "#475569",
+    "--sidebar-primary-foreground": "#ffffff",
+    "--sidebar-accent": "#e1e4e9",
+    "--sidebar-accent-foreground": "#121822",
+    "--sidebar-border": "#d8dbdf",
+    "--sidebar-ring": "#5d697b",
+    "--worktree-sidebar": "#eef0f3",
+    "--worktree-sidebar-foreground": "#121822",
+    "--worktree-sidebar-accent": "#e1e4e9",
+    "--worktree-sidebar-accent-foreground": "#121822",
+    "--worktree-sidebar-border": "#d8dbdf",
+    "--worktree-sidebar-section-divider": "#d2d4d8",
+    "--worktree-sidebar-ring": "#5d697b",
+    "--worktree-sidebar-active": "rgba(71, 85, 105, 0.14)",
+    "--worktree-sidebar-active-border": "#475569",
+    "--host-badge": "#dadee4",
+    "--host-badge-foreground": "#344050",
+    "--tab-bar": "#edeff2",
+    "--tab-active": "#fefefe",
+    "--tab-active-foreground": "#121822",
+    "--tab-inactive-foreground": "#48566a",
+    "--split-divider": "#d2d4d8",
+    "--split-divider-hover": "#b2b5ba",
+    "--chat-user-message": "rgba(71, 85, 105, 0.12)",
+    "--chat-bold-foreground": "#121822",
+    "--chat-muted-foreground": "#48566a",
+    "--chat-inline-code": "rgba(71, 85, 105, 0.1)",
+    "--chat-inline-code-foreground": "#121822",
+    "--chat-inline-code-border": "rgba(71, 85, 105, 0.28)",
+    "--chat-code-block": "rgba(255, 255, 255, 0.78)",
+    "--chat-selection": "rgba(71, 85, 105, 0.28)",
+    "--chat-selection-foreground": "#121822",
+    "--text-link": "#334155",
+    "--theme-accent-foreground": "#ffffff",
+    "--editor-selection": "rgba(71, 85, 105, 0.2)",
+    "--diff-added": "#15803d",
+    "--diff-removed": "#be123c",
+    "--git-decoration-added": "#15803d",
+    "--git-decoration-modified": "#b45309",
+    "--git-decoration-deleted": "#be123c",
+    "--git-decoration-renamed": "#0e7490",
+    "--git-decoration-untracked": "#6d28d9",
+    "--git-decoration-copied": "#0f766e",
+    "--git-decoration-ignored": "#7c8494"
+  },
+  "tokenColors": [
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#677384",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#6d28d9"
+      }
+    },
+    {
+      "scope": "string",
+      "settings": {
+        "foreground": "#047857"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language"
+      ],
+      "settings": {
+        "foreground": "#b45309"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#0369a1"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type"
+      ],
+      "settings": {
+        "foreground": "#334155"
+      }
+    },
+    {
+      "scope": "variable",
+      "settings": {
+        "foreground": "#121822"
+      }
+    },
+    {
+      "scope": "markup.heading",
+      "settings": {
+        "foreground": "#6d28d9",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "scope": "markup.underline.link",
+      "settings": {
+        "foreground": "#334155"
+      }
+    }
+  ],
+  "background": {
+    "path": "images/light-ice.webp",
+    "opacity": 1.0,
+    "size": "cover",
+    "position": "center"
+  }
+}

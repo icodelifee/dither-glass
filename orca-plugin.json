@@ -2,8 +2,8 @@
   "manifestVersion": 2,
   "id": "dither-glass",
   "name": "Dither Glass",
-  "version": "0.4.0",
-  "description": "MonoCode-inspired glass themes: five neon palettes over dithered, top-to-bottom fading scenery wallpapers.",
+  "version": "0.5.0",
+  "description": "MonoCode-inspired glass themes: five dark and five light neon palettes over dithered, top-to-bottom fading scenery wallpapers.",
   "author": {
     "name": "Mithun S. Menon",
     "url": "https://github.com/icodelifee"
@@ -17,28 +17,53 @@
     "themes": [
       {
         "id": "dither-glass-dark",
-        "title": "Dither Glass — Violet",
+        "title": "Dither Glass \u2014 Violet",
         "path": "themes/dark.json"
       },
       {
         "id": "dither-glass-cyan",
-        "title": "Dither Glass — Cyan",
+        "title": "Dither Glass \u2014 Cyan",
         "path": "themes/cyan.json"
       },
       {
         "id": "dither-glass-pink",
-        "title": "Dither Glass — Pink",
+        "title": "Dither Glass \u2014 Pink",
         "path": "themes/pink.json"
       },
       {
         "id": "dither-glass-amber",
-        "title": "Dither Glass — Amber",
+        "title": "Dither Glass \u2014 Amber",
         "path": "themes/amber.json"
       },
       {
         "id": "dither-glass-ice",
-        "title": "Dither Glass — Ice",
+        "title": "Dither Glass \u2014 Ice",
         "path": "themes/ice.json"
+      },
+      {
+        "id": "dither-glass-light-violet",
+        "title": "Dither Glass Light \u2014 Violet",
+        "path": "themes/light-violet.json"
+      },
+      {
+        "id": "dither-glass-light-cyan",
+        "title": "Dither Glass Light \u2014 Cyan",
+        "path": "themes/light-cyan.json"
+      },
+      {
+        "id": "dither-glass-light-pink",
+        "title": "Dither Glass Light \u2014 Pink",
+        "path": "themes/light-pink.json"
+      },
+      {
+        "id": "dither-glass-light-amber",
+        "title": "Dither Glass Light \u2014 Amber",
+        "path": "themes/light-amber.json"
+      },
+      {
+        "id": "dither-glass-light-ice",
+        "title": "Dither Glass Light \u2014 Ice",
+        "path": "themes/light-ice.json"
       }
     ]
   }
