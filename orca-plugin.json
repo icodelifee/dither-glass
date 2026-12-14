@@ -2,8 +2,8 @@
   "manifestVersion": 2,
   "id": "dither-glass",
   "name": "Dither Glass",
-  "version": "0.5.0",
-  "description": "MonoCode-inspired glass themes: five dark and five light neon palettes over dithered, top-to-bottom fading scenery wallpapers.",
+  "version": "0.6.0",
+  "description": "MonoCode-inspired glass themes: six dark and five light neon palettes over dithered, top-to-bottom fading scenery wallpapers, plus a gliding ASCII albatross.",
   "author": {
     "name": "Mithun S. Menon",
     "url": "https://github.com/icodelifee"
@@ -39,6 +39,11 @@
         "id": "dither-glass-ice",
         "title": "Dither Glass \u2014 Ice",
         "path": "themes/ice.json"
+      },
+      {
+        "id": "dither-glass-albatross",
+        "title": "Dither Glass \u2014 Albatross",
+        "path": "themes/albatross.json"
       },
       {
         "id": "dither-glass-light-violet",
