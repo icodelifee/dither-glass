@@ -108,14 +108,6 @@ VARIANTS = {
         "ramp": ["#f8fafc", "#d3dfee", "#5b6b82", "#202836"],
     },
 }
-# Animated variant; its still is rendered by render-albatross.py, not this script.
-ALBATROSS = {
-    "title": "Dither Glass — Albatross",
-    "veil": "#0a0b12",
-    "primary": "#9d7bff",
-    "image": "albatross-still.webp",
-    "video": "albatross.mp4",
-}
 
 
 def hex_rgb(value: str) -> tuple[int, int, int]:
@@ -175,22 +167,17 @@ def preview(images: dict[str, Image.Image]) -> Image.Image:
     groups = []
     for base in ("dark", "light"):
         names = [name for name in VARIANTS if VARIANTS[name]["base"] == base]
-        if base == "dark" and "albatross" in images:
-            names.append("albatross")
         sheet = Image.new("RGB", (width, len(names) * (height + gap) + gap))
         draw = ImageDraw.Draw(sheet)
         for row, name in enumerate(names):
-            variant = ALBATROSS if name == "albatross" else VARIANTS[name]
+            variant = VARIANTS[name]
             veil = np.array(hex_rgb(variant["veil"]), dtype=np.float32)[None, None, :]
             top = gap + row * (height + gap)
             sheet.paste(Image.new("RGB", (width, height + gap), variant["veil"]), (0, top - gap))
             picture = images[name].resize(SIZE, Image.Resampling.NEAREST)
-            if name == "albatross":
-                veiled = 0.8 * veil + 0.2 * np.asarray(picture.convert("RGB"), dtype=np.float32)
-            else:
-                picture = np.asarray(picture, dtype=np.float32)
-                rgb, alpha = picture[:, :, :3], picture[:, :, 3:4] / 255.0
-                veiled = 0.8 * veil + 0.2 * (rgb * alpha + veil * (1 - alpha))
+            picture = np.asarray(picture, dtype=np.float32)
+            rgb, alpha = picture[:, :, :3], picture[:, :, 3:4] / 255.0
+            veiled = 0.8 * veil + 0.2 * (rgb * alpha + veil * (1 - alpha))
             sheet.paste(Image.fromarray(veiled.astype(np.uint8), "RGB"), (0, top))
             light = base == "light"
             card = (255, 255, 255) if light else (10, 11, 18)
@@ -200,9 +187,7 @@ def preview(images: dict[str, Image.Image]) -> Image.Image:
             box = (16, top + 16, 16 + 520, top + 16 + 104)
             draw.rounded_rectangle(box, radius=10, fill=card, outline=edge)
             draw.text((32, top + 28), variant["title"], font=font(28), fill=ink)
-            detail = (f"{ALBATROSS['video']} · loops" if name == "albatross"
-                      else f"{name}.webp")
-            draw.text((32, top + 66), f"{detail} · primary {variant['primary']}",
+            draw.text((32, top + 66), f"{name}.webp · primary {variant['primary']}",
                       font=font(17), fill=dim)
             swatch = 16 + 520 - 84
             draw.rounded_rectangle((swatch, top + 52, swatch + 56, top + 108), radius=8,
@@ -224,10 +209,6 @@ def main() -> None:
         image.save(path, "WEBP", lossless=True, quality=100, method=6)
         rendered[name] = image
         print(f"{path.relative_to(ROOT)}  {path.stat().st_size / 1024:.0f} KiB")
-
-    still = ROOT / "images" / ALBATROSS["image"]
-    if still.exists():
-        rendered["albatross"] = Image.open(still).convert("RGB")
 
     sheet = preview(rendered)
     out = ROOT / "preview" / "variants.png"
