@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "dither-glass",
   "name": "Dither Glass",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "MonoCode-inspired glass themes: five dark and five light neon palettes over dithered, top-to-bottom fading scenery wallpapers.",
   "author": {
     "name": "Mithun S. Menon",
@@ -13,6 +13,42 @@
     "orca": ">=1.4.254"
   },
   "execution": "data",
+  "cover": {
+    "path": "images/cover.webp",
+    "alt": "Dither Glass violet cover: a neon rainy alley rendered in a four-color dithered purple palette, with the title Dither Glass and five palette dots"
+  },
+  "screenshots": [
+    {
+      "path": "images/screenshots/cyan.webp",
+      "alt": "Dither Glass Cyan: arctic coastline at blue hour with glacial ice and faint aurora, dithered in cyan and deep teal",
+      "caption": "Cyan — dark"
+    },
+    {
+      "path": "images/screenshots/pink.webp",
+      "alt": "Dither Glass Pink: a Tokyo park path at night with cherry blossoms and pink lanterns, dithered in pink and deep magenta",
+      "caption": "Pink — dark"
+    },
+    {
+      "path": "images/screenshots/amber.webp",
+      "alt": "Dither Glass Amber: desert dunes at warm dusk with dust haze and distant mesas, dithered in amber and warm brown",
+      "caption": "Amber — dark"
+    },
+    {
+      "path": "images/screenshots/light-violet.webp",
+      "alt": "Dither Glass Light Violet: a neon rainy alley rendered in a pale lavender dither",
+      "caption": "Violet — light"
+    },
+    {
+      "path": "images/screenshots/light-cyan.webp",
+      "alt": "Dither Glass Light Cyan: an arctic coastline rendered in a pale cyan dither",
+      "caption": "Cyan — light"
+    },
+    {
+      "path": "images/screenshots/light-pink.webp",
+      "alt": "Dither Glass Light Pink: a Tokyo park path at night rendered in a pale pink dither",
+      "caption": "Pink — light"
+    }
+  ],
   "contributes": {
     "themes": [
       {
